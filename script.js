@@ -10,19 +10,17 @@ document.addEventListener("DOMContentLoaded", function () {
   }).addTo(map);
 
   const routeStops = [
-    { day: "Day 1 (11th)", title: "Bandaranaike Airport", coords: [7.1803, 79.8841],
+    { day: "Arrival • 11th Jan", title: "Bandaranaike Airport", coords: [7.1803, 79.8841],
       desc: "Meet your Dream Island Travels & Tours chauffeur and transfer to Sigiriya." },
-    { day: "Days 1 – 2 (11th – 12th)", title: "Sigiriya", coords: [7.9570, 80.7603],
-      desc: "Optional culture show, Habarana elephant safari, village tour and Ayurveda massage." },
-    { day: "Day 3 (13th)", title: "Kandy", coords: [7.2906, 80.6337],
-      desc: "Spice garden, Temple of the Tooth and a walk around Kandy Lake." },
-    { day: "Days 4 – 5 (14th – 15th)", title: "Nuwara Eliya", coords: [6.9497, 80.7891],
-      desc: "Botanical Garden, gem museum, tea factory, tea plantation and Ramboda Falls." },
-    { day: "Days 6 – 7 (16th – 17th)", title: "Ella", coords: [6.8667, 81.0467],
-      desc: "Scenic train ride, Little Adam’s Peak and Nine Arch Bridge." },
-    { day: "Days 8 – 9 (18th – 19th)", title: "Yala", coords: [6.3725, 81.5160],
-      desc: "Ravana Falls en route, evening leisure and an optional Yala safari." },
-    { day: "Days 9 – 11 (19th – 21st)", title: "Down South", coords: [6.0100, 80.2494],
+    { day: "2 Nights • 11th – 12th Jan", title: "Sigiriya", coords: [7.9570, 80.7603],
+      desc: "Traditional culture show, Habarana elephant safari, village tour and Ayurveda massage." },
+    { day: "2 Nights • 13th – 14th Jan", title: "Kandy", coords: [7.2906, 80.6337],
+      desc: "Spice garden, Temple of the Tooth, Kandy Lake walk, Botanical Garden and gem museum." },
+    { day: "2 Nights • 15th – 16th Jan", title: "Nuwara Eliya", coords: [6.9497, 80.7891],
+      desc: "Tea factory, tea plantation, Ramboda Falls, scenic train ride or Ambewela Farm." },
+    { day: "2 Nights • 17th – 18th Jan", title: "Yala", coords: [6.3725, 81.5160],
+      desc: "Ravana Falls en route, evening leisure and Yala National Park jeep safari." },
+    { day: "3 Nights • 19th – 21st Jan", title: "Down South", coords: [6.0100, 80.2494],
       desc: "Beach stay, Koggala Lagoon boat ride, sea turtle hatchery and Galle city tour." }
   ];
 
